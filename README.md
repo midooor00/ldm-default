@@ -1,5 +1,34 @@
 # LDM + No Shake by Default
 
-Geode mod for Geometry Dash 2.2091 (Windows). Ticks Low Detail Mode and Disable Shake the first time you open an online level.
+A small [Geode](https://geode-sdk.org) mod for Geometry Dash that ticks **Low Detail Mode** and **Disable Shake** for you on online levels.
 
-Builds automatically: Actions tab > latest run > Build Output.
+## What it does
+
+- Ticks both boxes the first time you open an online level.
+- Only ticks Low Detail Mode if the level supports it.
+- If you untick a box yourself, it stays unticked unless you download the level again.
+- Each box has its own on/off switch in the mod's settings.
+
+## Requirements
+
+- Geometry Dash 2.2091 (Windows)
+- Geode 6.2.0 or newer
+
+## Install
+
+1. Open the **Actions** tab and click the latest successful run.
+2. Download **Build Output** and unzip it.
+3. Put the `.geode` file in `Geometry Dash/geode/mods`.
+4. Restart the game.
+
+## Build it yourself
+
+With the [Geode CLI and SDK](https://docs.geode-sdk.org) set up:
+
+```
+geode build
+```
+
+## Note
+
+This mod was written with AI help, so it can't be submitted to the official Geode index.
