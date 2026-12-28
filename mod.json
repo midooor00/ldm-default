@@ -1,0 +1,25 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "midooor.ldm-shake-default",
+	"name": "LDM + No Shake by Default",
+	"version": "v1.0.0",
+	"developer": "midooor",
+	"description": "Ticks Low Detail Mode and Disable Shake by default on every online level.",
+	"settings": {
+		"low-detail": {
+			"type": "bool",
+			"name": "Low Detail Mode by default",
+			"description": "Ticks Low Detail Mode the first time you open a level that supports it.",
+			"default": true
+		},
+		"disable-shake": {
+			"type": "bool",
+			"name": "Disable Shake by default",
+			"description": "Ticks Disable Shake the first time you open a level.",
+			"default": true
+		}
+	}
+}
