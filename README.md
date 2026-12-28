@@ -11,14 +11,14 @@ A small [Geode](https://geode-sdk.org) mod for Geometry Dash that ticks **Low De
 
 ## Requirements
 
-- Geometry Dash 2.2091 (Windows)
+- Geometry Dash 2.2091 on Windows, macOS, Android (32-bit and 64-bit) or iOS
 - Geode 6.2.0 or newer
 
 ## Install
 
 1. Open the **Actions** tab and click the latest successful run.
 2. Download **Build Output** and unzip it.
-3. Put the `.geode` file in `Geometry Dash/geode/mods`.
+3. Put the `.geode` file in Geode's `mods` folder (on Windows, `Geometry Dash/geode/mods`). The same file works on every platform.
 4. Restart the game.
 
 ## Build it yourself

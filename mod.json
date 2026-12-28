@@ -1,11 +1,14 @@
 {
 	"geode": "6.2.0",
 	"gd": {
-		"win": "2.2091"
+		"win": "2.2091",
+		"mac": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
 	},
 	"id": "midooor.ldm-shake-default",
 	"name": "LDM + No Shake by Default",
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"developer": "midooor",
 	"description": "Ticks Low Detail Mode and Disable Shake by default on every online level.",
 	"settings": {
