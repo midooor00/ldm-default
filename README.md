@@ -16,10 +16,9 @@ A small [Geode](https://geode-sdk.org) mod for Geometry Dash that ticks **Low De
 
 ## Install
 
-1. Open the **Actions** tab and click the latest successful run.
-2. Download **Build Output** and unzip it.
-3. Put the `.geode` file in Geode's `mods` folder (on Windows, `Geometry Dash/geode/mods`). The same file works on every platform.
-4. Restart the game.
+1. Download the `.geode` file from the [latest release](https://github.com/midooor00/ldm-default/releases/latest).
+2. Put the `.geode` file in Geode's `mods` folder (on Windows, `Geometry Dash/geode/mods`). The same file works on every platform.
+3. Restart the game.
 
 ## Build it yourself
 
