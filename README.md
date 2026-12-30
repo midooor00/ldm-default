@@ -2,6 +2,8 @@
 
 A small [Geode](https://geode-sdk.org) mod for Geometry Dash that ticks **Low Detail Mode** and **Disable Shake** for you on online levels.
 
+**This mod was made by [Claude](https://claude.ai), Anthropic's AI, at midooor00's request.**
+
 ## What it does
 
 - Ticks both boxes the first time you open an online level.
@@ -30,4 +32,4 @@ geode build
 
 ## Note
 
-This mod was written with AI help, so it can't be submitted to the official Geode index.
+Because the code was written by AI, this mod can't be submitted to the official Geode index.
